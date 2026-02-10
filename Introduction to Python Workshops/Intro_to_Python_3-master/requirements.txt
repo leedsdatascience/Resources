@@ -4,7 +4,7 @@ seaborn==0.9
 pandas
 sklearn
 statsmodels
-geopandas == 0.6.1
+geopandas == 1.1.2
 pysal
 descartes
 pyproj ==2.*
